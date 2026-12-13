@@ -1,0 +1,158 @@
+{
+ "cherry-cscoop": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   60,
+   140,
+   170,
+   270
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cherry-citem": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   325,
+   245,
+   430,
+   372
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "pistachio-cscoop": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   460,
+   140,
+   570,
+   270
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "pistachio-citem": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   730,
+   245,
+   825,
+   325
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "banoffee-cscoop": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   860,
+   140,
+   970,
+   265
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "banoffee-citem": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   1135,
+   245,
+   1222,
+   325
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cotton-cscoop": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   60,
+   195,
+   170,
+   315
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cotton-citem": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   335,
+   295,
+   418,
+   390
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "ube-cscoop": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   460,
+   195,
+   570,
+   315
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "ube-citem": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   732,
+   292,
+   825,
+   380
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "blackout-cscoop": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   860,
+   195,
+   970,
+   315
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "blackout-citem": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   1132,
+   292,
+   1225,
+   380
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "blackout-b": {
+  "src": "/home/claude/ref/stills/0270.png",
+  "box": [
+   825,
+   212,
+   902,
+   298
+  ],
+  "models": [
+   "bi"
+  ]
+ }
+}

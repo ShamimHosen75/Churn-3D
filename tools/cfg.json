@@ -1,0 +1,572 @@
+{
+ "cherry-main": {
+  "src": "/home/claude/ref/stills/0000.png",
+  "box": [
+   340,
+   82,
+   900,
+   640
+  ],
+  "models": [
+   "bi",
+   "isn"
+  ],
+  "erase": [
+   [
+    340,
+    145,
+    445,
+    255
+   ],
+   [
+    825,
+    130,
+    900,
+    200
+   ],
+   [
+    795,
+    395,
+    885,
+    480
+   ],
+   [
+    405,
+    430,
+    465,
+    495
+   ],
+   [
+    800,
+    510,
+    905,
+    640
+   ],
+   [
+    340,
+    240,
+    440,
+    520
+   ]
+  ]
+ },
+ "cherry-a": {
+  "src": "/home/claude/ref/stills/0000.png",
+  "box": [
+   825,
+   130,
+   900,
+   200
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cherry-b": {
+  "src": "/home/claude/ref/stills/0000.png",
+  "box": [
+   795,
+   395,
+   885,
+   480
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cherry-c": {
+  "src": "/home/claude/ref/stills/0000.png",
+  "box": [
+   405,
+   430,
+   465,
+   495
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "pistachio-main": {
+  "src": "/home/claude/ref/stills/0060.png",
+  "box": [
+   340,
+   82,
+   900,
+   640
+  ],
+  "models": [
+   "bi",
+   "isn"
+  ],
+  "erase": [
+   [
+    330,
+    130,
+    425,
+    225
+   ],
+   [
+    835,
+    125,
+    905,
+    215
+   ],
+   [
+    812,
+    390,
+    905,
+    478
+   ],
+   [
+    398,
+    438,
+    462,
+    505
+   ],
+   [
+    340,
+    240,
+    440,
+    520
+   ]
+  ]
+ },
+ "pistachio-a": {
+  "src": "/home/claude/ref/stills/0060.png",
+  "box": [
+   835,
+   125,
+   905,
+   215
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "pistachio-b": {
+  "src": "/home/claude/ref/stills/0060.png",
+  "box": [
+   812,
+   390,
+   905,
+   478
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "pistachio-c": {
+  "src": "/home/claude/ref/stills/0060.png",
+  "box": [
+   398,
+   438,
+   462,
+   505
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "banoffee-main": {
+  "src": "/home/claude/ref/stills/0100.png",
+  "box": [
+   340,
+   82,
+   900,
+   640
+  ],
+  "models": [
+   "bi",
+   "isn"
+  ],
+  "erase": [
+   [
+    325,
+    150,
+    420,
+    245
+   ],
+   [
+    818,
+    125,
+    900,
+    205
+   ],
+   [
+    812,
+    395,
+    900,
+    488
+   ],
+   [
+    392,
+    445,
+    452,
+    500
+   ],
+   [
+    340,
+    240,
+    440,
+    520
+   ]
+  ]
+ },
+ "banoffee-a": {
+  "src": "/home/claude/ref/stills/0100.png",
+  "box": [
+   818,
+   125,
+   900,
+   205
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "banoffee-b": {
+  "src": "/home/claude/ref/stills/0100.png",
+  "box": [
+   812,
+   395,
+   900,
+   488
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "banoffee-c": {
+  "src": "/home/claude/ref/stills/0100.png",
+  "box": [
+   392,
+   445,
+   452,
+   500
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cotton-main": {
+  "src": "/home/claude/ref/stills/0160.png",
+  "box": [
+   340,
+   82,
+   900,
+   640
+  ],
+  "models": [
+   "bi",
+   "isn"
+  ],
+  "erase": [
+   [
+    330,
+    155,
+    425,
+    255
+   ],
+   [
+    830,
+    115,
+    900,
+    190
+   ],
+   [
+    808,
+    395,
+    875,
+    480
+   ],
+   [
+    410,
+    445,
+    468,
+    505
+   ],
+   [
+    340,
+    82,
+    418,
+    520
+   ],
+   [
+    340,
+    240,
+    440,
+    520
+   ]
+  ]
+ },
+ "cotton-a": {
+  "src": "/home/claude/ref/stills/0160.png",
+  "box": [
+   830,
+   115,
+   900,
+   190
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cotton-b": {
+  "src": "/home/claude/ref/stills/0160.png",
+  "box": [
+   808,
+   395,
+   875,
+   480
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cotton-c": {
+  "src": "/home/claude/ref/stills/0160.png",
+  "box": [
+   410,
+   445,
+   468,
+   505
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "ube-main": {
+  "src": "/home/claude/ref/stills/0220.png",
+  "box": [
+   340,
+   82,
+   900,
+   640
+  ],
+  "models": [
+   "bi",
+   "isn"
+  ],
+  "erase": [
+   [
+    330,
+    150,
+    425,
+    245
+   ],
+   [
+    825,
+    125,
+    905,
+    205
+   ],
+   [
+    810,
+    395,
+    892,
+    478
+   ],
+   [
+    398,
+    428,
+    466,
+    500
+   ],
+   [
+    340,
+    240,
+    440,
+    520
+   ]
+  ]
+ },
+ "ube-a": {
+  "src": "/home/claude/ref/stills/0220.png",
+  "box": [
+   825,
+   125,
+   905,
+   205
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "ube-b": {
+  "src": "/home/claude/ref/stills/0220.png",
+  "box": [
+   810,
+   395,
+   892,
+   478
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "ube-c": {
+  "src": "/home/claude/ref/stills/0220.png",
+  "box": [
+   398,
+   428,
+   466,
+   500
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "blackout-main": {
+  "src": "/home/claude/ref/cand/0262.png",
+  "box": [
+   340,
+   82,
+   900,
+   640
+  ],
+  "models": [
+   "bi",
+   "isn"
+  ],
+  "erase": [
+   [
+    335,
+    145,
+    430,
+    240
+   ],
+   [
+    830,
+    125,
+    905,
+    205
+   ],
+   [
+    822,
+    395,
+    900,
+    480
+   ],
+   [
+    388,
+    450,
+    456,
+    525
+   ],
+   [
+    340,
+    240,
+    440,
+    520
+   ]
+  ]
+ },
+ "blackout-a": {
+  "src": "/home/claude/ref/cand/0262.png",
+  "box": [
+   830,
+   125,
+   905,
+   205
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "blackout-c": {
+  "src": "/home/claude/ref/cand/0262.png",
+  "box": [
+   388,
+   450,
+   456,
+   525
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cherry-tile": {
+  "src": "/home/claude/ref/stills/0392.png",
+  "box": [
+   120,
+   270,
+   360,
+   510
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "pistachio-tile": {
+  "src": "/home/claude/ref/stills/0392.png",
+  "box": [
+   530,
+   270,
+   750,
+   510
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "banoffee-tile": {
+  "src": "/home/claude/ref/stills/0392.png",
+  "box": [
+   940,
+   270,
+   1130,
+   510
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cotton-tile": {
+  "src": "/home/claude/ref/stills/0412.png",
+  "box": [
+   120,
+   220,
+   360,
+   460
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "ube-tile": {
+  "src": "/home/claude/ref/stills/0412.png",
+  "box": [
+   540,
+   220,
+   740,
+   470
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "blackout-tile": {
+  "src": "/home/claude/ref/stills/0412.png",
+  "box": [
+   940,
+   215,
+   1140,
+   455
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "empty-glass": {
+  "src": "/home/claude/ref/stills/0480.png",
+  "box": [
+   590,
+   300,
+   800,
+   680
+  ],
+  "models": [
+   "bi"
+  ]
+ }
+}

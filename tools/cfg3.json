@@ -1,0 +1,74 @@
+{
+ "cherry-cglass": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   178,
+   85,
+   305,
+   372
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "pistachio-cglass": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   578,
+   82,
+   705,
+   372
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "banoffee-cglass": {
+  "src": "/home/claude/ref/stills/0323.png",
+  "box": [
+   980,
+   82,
+   1108,
+   372
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "cotton-cglass": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   178,
+   120,
+   305,
+   420
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "ube-cglass": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   578,
+   120,
+   705,
+   420
+  ],
+  "models": [
+   "bi"
+  ]
+ },
+ "blackout-cglass": {
+  "src": "/home/claude/ref/stills/0345.png",
+  "box": [
+   980,
+   120,
+   1108,
+   420
+  ],
+  "models": [
+   "bi"
+  ]
+ }
+}
