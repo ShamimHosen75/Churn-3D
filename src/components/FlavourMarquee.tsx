@@ -34,9 +34,11 @@ export function FlavourMarquee() {
   return (
     <section className="marquee" data-header="dark" aria-label="Six flavours">
       <p className="sr-only">{FLAVOURS.map((f) => f.title).join(', ')}</p>
-      <div className="marquee__track">
-        <Row hidden />
-        <Row hidden />
+      <div className="marquee__drift">
+        <div className="marquee__track">
+          <Row hidden />
+          <Row hidden />
+        </div>
       </div>
     </section>
   );

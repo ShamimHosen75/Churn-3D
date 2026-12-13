@@ -82,6 +82,18 @@ interface Els {
   panel: HTMLElement | null;
 }
 
+let intro: gsap.core.Timeline | null = null;
+/** The page-load intro animates the same elements a swap does, so a swap settles it first. */
+export function setIntro(tl: gsap.core.Timeline | null) {
+  intro = tl;
+}
+export function settleIntro() {
+  if (!intro) return;
+  const tl = intro;
+  intro = null;
+  tl.progress(1).kill();
+}
+
 export class HeroController {
   current = 0;
   private target: number | null = null;
@@ -126,6 +138,7 @@ export class HeroController {
   }
 
   private begin(to: number, dir: Dir) {
+    settleIntro();
     const from = this.current;
     this.target = to;
     this.dir = dir;

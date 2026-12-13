@@ -138,6 +138,9 @@
 .layer img {
   object-fit: contain;
 }
+.float--0 {
+  animation: float-glass 6.5s ease-in-out -2s infinite;
+}
 .float--1 {
   animation: float-a 7.4s ease-in-out infinite;
 }
@@ -153,13 +156,22 @@
 .float--5 {
   animation: float-c 9s ease-in-out -4s infinite;
 }
+@keyframes float-glass {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, calc(-7 * var(--u)), 0) rotate(-0.6deg);
+  }
+}
 @keyframes float-a {
   0%,
   100% {
     transform: translate3d(0, 0, 0) rotate(0deg);
   }
   50% {
-    transform: translate3d(0, -7px, 0) rotate(-3deg);
+    transform: translate3d(0, calc(-15 * var(--u)), 0) rotate(-5deg);
   }
 }
 @keyframes float-b {
@@ -168,7 +180,7 @@
     transform: translate3d(0, 0, 0) rotate(0deg);
   }
   50% {
-    transform: translate3d(2px, 6px, 0) rotate(4deg);
+    transform: translate3d(calc(4 * var(--u)), calc(13 * var(--u)), 0) rotate(6deg);
   }
 }
 @keyframes float-c {
@@ -177,7 +189,7 @@
     transform: translate3d(0, 0, 0);
   }
   50% {
-    transform: translate3d(6px, -8px, 0);
+    transform: translate3d(calc(10 * var(--u)), calc(-14 * var(--u)), 0) rotate(-2deg);
   }
 }
 html.qa-freeze .float {
@@ -754,4 +766,23 @@ html.qa-freeze .parallax {
   .drips {
     height: 60px;
   }
+}
+
+/* ---------- Scroll exit (--hx: 0 → 1 as the hero leaves; set in src/motion/sections.ts) ---------- */
+.hero__art {
+  translate: 0 calc(var(--hx, 0) * -18vh);
+}
+.hero__copy {
+  translate: 0 calc(var(--hx, 0) * -8vh);
+}
+.builder {
+  translate: 0 calc(var(--hx, 0) * -5vh);
+}
+.backdrop__word,
+.backdrop__in-word {
+  translate: 0 calc(var(--hx, 0) * 16vh);
+}
+.drips__svg {
+  transform-origin: 50% 0;
+  scale: 1 calc(1 + var(--hx, 0) * 0.9);
 }

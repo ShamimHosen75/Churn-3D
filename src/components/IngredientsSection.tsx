@@ -10,7 +10,7 @@ export function IngredientsSection() {
   useEffect(() => revealOnce(headRef.current!, 'is-revealed'), []);
   return (
     <section id="ingredients" className="ingredients" data-header="dark" tabIndex={-1} aria-labelledby="ing-title">
-      <p className="micro ingredients__eyebrow">Ingredients</p>
+      <p className="micro ingredients__eyebrow" data-fade>Ingredients</p>
       <h2 ref={headRef} className="stack-title" id="ing-title" aria-label="Nothing thin goes in.">
         {LINES.map((line, li) => (
           <span key={line} className="stack-title__line" aria-hidden="true">

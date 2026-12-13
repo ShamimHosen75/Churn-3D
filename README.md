@@ -36,6 +36,14 @@ first crossover at source frames 30, 33, 36, 39, 42 and 48. The MP4 itself is ne
 Hero layout uses a calibration unit `--u` (1u = 1 px at 1280 × 760), so the desktop composition scales without
 changing wraps. Under 820 px the hero restacks: copy, artwork window, rail, then the full builder.
 
+## Motion
+
+- `src/motion/smooth.ts`: Lenis inertial wheel scrolling, ticked by GSAP and synced to ScrollTrigger. Touch keeps native scrolling. Add `?nosmooth` to turn it off.
+- `src/motion/intro.ts`: the hero's page-load entrance (word rises, glass lifts, ingredients pop in, copy, panel and rail settle). A swap settles it first. It is skipped under `?qa` unless `&intro` is added.
+- `src/motion/sections.ts`: scroll choreography. The hero exit drives `--hx` (art lifts, word sinks, drips stretch); headings marked `data-rise` rise letter by letter; `data-fade` lines fade up; cards and tiles stack in by row; card and tile art drift via `--sp`; the marquee is pushed by the scroll; the footer glass rises and the wordmark drips stretch.
+- Scroll-linked values go through CSS variables and the individual `translate` / `scale` / `rotate` properties, so they compose with the swap controller's and hover transforms.
+- With `prefers-reduced-motion: reduce`, smooth scrolling and travel are off and reveals become short fades.
+
 ## QA hooks
 
 Open the site with `?qa` (or any dev build) and use `window.__churn` in the console:

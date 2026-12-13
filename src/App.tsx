@@ -7,10 +7,21 @@ import { MenuSection } from './components/MenuSection';
 import { NewsletterFooter } from './components/NewsletterFooter';
 import { ShakeHero } from './components/ShakeHero';
 import { Story } from './components/Story';
+import { useEffect } from 'react';
 import { useStore } from './lib/store';
+import { initSectionMotion } from './motion/sections';
+import { initSmoothScroll } from './motion/smooth';
 
 export default function App() {
   const announcement = useStore((s) => s.announcement);
+  useEffect(() => {
+    const stopSmooth = initSmoothScroll();
+    const stopMotion = initSectionMotion();
+    return () => {
+      stopMotion();
+      stopSmooth();
+    };
+  }, []);
   return (
     <>
       <a className="skip" href="#menu">
