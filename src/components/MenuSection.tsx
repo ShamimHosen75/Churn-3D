@@ -4,6 +4,8 @@ import { CATEGORIES, FLAVOURS, type Filter } from '../data/flavours';
 import { heroBus } from '../lib/heroBus';
 import { defaultConfig, formatCents } from '../lib/pricing';
 import { store } from '../lib/store';
+import { scrollToY } from '../motion/smooth';
+import { RiseLines } from './RiseText';
 
 function MenuCard({ index }: { index: number }) {
   const f = FLAVOURS[index];
@@ -11,8 +13,7 @@ function MenuCard({ index }: { index: number }) {
   const p = f.palette;
   const explore = () => {
     heroBus.go(index);
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    scrollToY(0);
   };
   return (
     <article
@@ -66,12 +67,11 @@ export function MenuSection() {
   );
   return (
     <section id="menu" className="menu" data-header="light" tabIndex={-1} aria-labelledby="menu-title">
-      <p className="micro menu__eyebrow">The menu · Six thickshakes</p>
-      <h2 className="menu__title" id="menu-title">
-        <span>On the</span>
-        <span>Counter</span>
+      <p className="micro menu__eyebrow" data-fade>The menu · Six thickshakes</p>
+      <h2 className="menu__title" id="menu-title" data-rise>
+        <RiseLines lines={['On the', 'Counter']} />
       </h2>
-      <div className="menu__controls">
+      <div className="menu__controls" data-fade="0.2">
         <div className="filters" role="group" aria-label="Filter the menu">
           {CATEGORIES.map((c) => (
             <button key={c} type="button" aria-pressed={filter === c} onClick={() => setFilter(c)}>

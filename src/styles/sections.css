@@ -90,7 +90,7 @@
   box-shadow: 0 calc(34 * var(--s)) calc(50 * var(--s)) calc(-30 * var(--s)) color-mix(in srgb, var(--c-edge) 75%, transparent);
   display: flex;
   flex-direction: column;
-  animation: card-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation: card-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
 }
 @keyframes card-in {
   from {
@@ -384,10 +384,8 @@
     transform: translate3d(-50%, 0, 0);
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  .marquee__track {
-    animation: none !important;
-  }
+html.calm .marquee__track {
+  animation: none !important;
 }
 
 /* ---------- Story ---------- */
@@ -798,4 +796,51 @@
     width: 36px;
     height: 36px;
   }
+}
+
+/* ---------- Scroll motion (driven from src/motion/sections.ts) ---------- */
+.card__glass {
+  translate: 0 calc(var(--sp, 0) * -8%);
+}
+.card__scoop {
+  translate: 0 calc(var(--sp, 0) * -30%);
+  rotate: calc(var(--sp, 0) * 10deg);
+}
+.card__item {
+  translate: 0 calc(var(--sp, 0) * -38%);
+  rotate: calc(var(--sp, 0) * -12deg);
+}
+.card__word {
+  translate: calc(var(--sp, 0) * -7%) 0;
+}
+.tile__img {
+  translate: 0 calc(var(--sp, 0) * -12%);
+  rotate: calc(var(--sp, 0) * 4deg);
+}
+.tile__num {
+  translate: calc(var(--sp, 0) * 22%) 0;
+}
+[data-rise] .rise-line {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  /* Room for tall glyphs and the extruded shadow under the letters. */
+  padding: 0.1em 0.06em 0.14em 0;
+  margin: -0.1em -0.06em -0.14em 0;
+}
+[data-rise-char] {
+  display: inline-block;
+  white-space: pre;
+}
+.marquee__drift {
+  width: max-content;
+}
+.wordmark__text {
+  white-space: nowrap;
+}
+.wordmark__text [data-rise-char] {
+  vertical-align: top;
+}
+.wordmark__drip {
+  transform-origin: 50% 0;
 }

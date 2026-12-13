@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { EMPTY_GLASS } from '../data/art';
+import { RiseLines } from './RiseText';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 // Drips under the wordmark: x (% of wordmark width), length (em), width (em)
@@ -31,17 +32,13 @@ export function NewsletterFooter() {
     <footer id="visit" className="footer" data-header="dark" tabIndex={-1}>
       <div className="footer__grid">
         <div className="footer__signup">
-          <h2 className="footer__title">
-            <span>Be first</span>
-            <span>to</span>
-            <span>the</span>
-            <span>next</span>
-            <span>pour.</span>
+          <h2 className="footer__title" data-rise>
+            <RiseLines lines={['Be first', 'to', 'the', 'next', 'pour.']} />
           </h2>
-          <p className="footer__note">
+          <p className="footer__note" data-fade="0.15">
             New flavours land on the first Friday of every month. Get the recipe card a week early.
           </p>
-          <form className="signup" onSubmit={submit} noValidate>
+          <form className="signup" onSubmit={submit} noValidate data-fade="0.25">
             <label htmlFor="signup-email" className="sr-only">
               Email address
             </label>
@@ -71,7 +68,7 @@ export function NewsletterFooter() {
           <img src={EMPTY_GLASS.src} alt="An empty fluted shake glass" loading="lazy" width={EMPTY_GLASS.size[0]} height={EMPTY_GLASS.size[1]} />
           <figcaption className="micro">07 / ??? · The glass is empty. For now.</figcaption>
         </figure>
-        <div className="footer__cols">
+        <div className="footer__cols" data-fade="0.2">
           <div>
             <h3 className="micro">Visit</h3>
             <ul>
@@ -100,7 +97,13 @@ export function NewsletterFooter() {
         </div>
       </div>
       <div className="wordmark" aria-hidden="true">
-        <span className="wordmark__text">CHURN</span>
+        <span className="wordmark__text" data-rise="fade">
+          {'CHURN'.split('').map((c, i) => (
+            <span key={i} data-rise-char>
+              {c}
+            </span>
+          ))}
+        </span>
         {DRIPS.map(([x, len, w], i) => (
           <span
             key={i}

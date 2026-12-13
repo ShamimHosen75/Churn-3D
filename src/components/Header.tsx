@@ -1,3 +1,4 @@
+import { scrollToY } from '../motion/smooth';
 import { useEffect, useRef, useState } from 'react';
 import { store, useStore } from '../lib/store';
 import { Logo } from './Logo';
@@ -44,9 +45,8 @@ export function Header() {
     if (!el) return;
     e.preventDefault();
     setOpen(false);
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const top = hash === '#shakes' ? 0 : el.getBoundingClientRect().top + window.scrollY - (ref.current?.offsetHeight ?? 82) + 2;
-    window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
+    scrollToY(top);
     history.replaceState(null, '', hash);
     (el as HTMLElement).focus?.({ preventScroll: true });
   };

@@ -66,7 +66,7 @@ export function applyTheme(index: number) {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', p.base);
 }
 
-const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reducedMotion = () => document.documentElement.classList.contains('calm');
 
 interface Els {
   inBg: HTMLElement;
@@ -80,6 +80,18 @@ interface Els {
   inCopyParts: HTMLElement[];
   inTitleChars: HTMLElement[];
   panel: HTMLElement | null;
+}
+
+let intro: gsap.core.Timeline | null = null;
+/** The page-load intro animates the same elements a swap does, so a swap settles it first. */
+export function setIntro(tl: gsap.core.Timeline | null) {
+  intro = tl;
+}
+export function settleIntro() {
+  if (!intro) return;
+  const tl = intro;
+  intro = null;
+  tl.progress(1).kill();
 }
 
 export class HeroController {
@@ -126,6 +138,7 @@ export class HeroController {
   }
 
   private begin(to: number, dir: Dir) {
+    settleIntro();
     const from = this.current;
     this.target = to;
     this.dir = dir;

@@ -3,7 +3,15 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 gsap.registerPlugin(ScrollTrigger);
 
-export const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/**
+ * The owner wants the full motion of the reference to play for everyone, so the OS
+ * reduced-motion setting is not followed. Calm mode is opt-in: add ?calm to the URL.
+ */
+export const calmMode = () => document.documentElement.classList.contains('calm');
+export const prefersReduced = calmMode;
+if (typeof location !== 'undefined' && new URLSearchParams(location.search).has('calm')) {
+  document.documentElement.classList.add('calm');
+}
 
 /** Adds a class once the element scrolls into view. Content is visible without JS and with reduced motion. */
 export function revealOnce(el: HTMLElement, cls: string) {

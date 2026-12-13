@@ -8,6 +8,7 @@ import { Builder } from './Builder';
 import { FlavourCopy } from './FlavourCopy';
 import { FlavourRail } from './FlavourRail';
 import { HeroDrips } from './HeroDrips';
+import { playHeroIntro } from '../motion/intro';
 import { ShakeArtwork } from './ShakeArtwork';
 
 interface Scene {
@@ -61,6 +62,9 @@ export function ShakeHero() {
   useLayoutEffect(() => {
     applyTheme(0);
   }, []);
+
+  // Entrance choreography; runs before first paint so nothing flashes in its settled place.
+  useLayoutEffect(() => playHeroIntro(rootRef.current!), []);
 
   useEffect(() => {
     const root = rootRef.current!;
@@ -123,7 +127,7 @@ export function ShakeHero() {
   useEffect(() => {
     const root = rootRef.current!;
     const fine = window.matchMedia('(pointer: fine)');
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const reduce = { get matches() { return document.documentElement.classList.contains('calm'); } };
     let tx = 0;
     let ty = 0;
     let x = 0;
