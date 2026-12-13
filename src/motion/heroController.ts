@@ -66,7 +66,7 @@ export function applyTheme(index: number) {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', p.base);
 }
 
-const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reducedMotion = () => document.documentElement.classList.contains('calm');
 
 interface Els {
   inBg: HTMLElement;

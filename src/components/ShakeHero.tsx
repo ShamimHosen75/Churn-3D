@@ -127,7 +127,7 @@ export function ShakeHero() {
   useEffect(() => {
     const root = rootRef.current!;
     const fine = window.matchMedia('(pointer: fine)');
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const reduce = { get matches() { return document.documentElement.classList.contains('calm'); } };
     let tx = 0;
     let ty = 0;
     let x = 0;

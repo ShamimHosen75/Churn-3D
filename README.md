@@ -42,7 +42,7 @@ changing wraps. Under 820 px the hero restacks: copy, artwork window, rail, then
 - `src/motion/intro.ts`: the hero's page-load entrance (word rises, glass lifts, ingredients pop in, copy, panel and rail settle). A swap settles it first. It is skipped under `?qa` unless `&intro` is added.
 - `src/motion/sections.ts`: scroll choreography. The hero exit drives `--hx` (art lifts, word sinks, drips stretch); headings marked `data-rise` rise letter by letter; `data-fade` lines fade up; cards and tiles stack in by row; card and tile art drift via `--sp`; the marquee is pushed by the scroll; the footer glass rises and the wordmark drips stretch.
 - Scroll-linked values go through CSS variables and the individual `translate` / `scale` / `rotate` properties, so they compose with the swap controller's and hover transforms.
-- With `prefers-reduced-motion: reduce`, smooth scrolling and travel are off and reveals become short fades.
+- Motion plays for everyone, including when the OS asks for reduced motion (the owner's choice). Add `?calm` to the URL for a calm mode: no smooth scroll or travel, instant swaps, short fades.
 
 ## QA hooks
 

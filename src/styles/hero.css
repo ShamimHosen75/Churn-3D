@@ -200,16 +200,14 @@ html.qa-freeze .float {
 html.qa-freeze .parallax {
   transform: none;
 }
-@media (prefers-reduced-motion: reduce) {
-  .float {
-    animation: none !important;
-  }
-  .parallax {
-    transform: none;
-  }
-  .scene[data-scene='cur'] {
-    animation: rm-fade 0.25s ease both;
-  }
+html.calm .float {
+  animation: none !important;
+}
+html.calm .parallax {
+  transform: none;
+}
+html.calm .scene[data-scene='cur'] {
+  animation: rm-fade 0.25s ease both;
 }
 @keyframes rm-fade {
   from {

@@ -384,10 +384,8 @@
     transform: translate3d(-50%, 0, 0);
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  .marquee__track {
-    animation: none !important;
-  }
+html.calm .marquee__track {
+  animation: none !important;
 }
 
 /* ---------- Story ---------- */

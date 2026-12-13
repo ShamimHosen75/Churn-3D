@@ -235,8 +235,16 @@ const state = (page) =>
 
 // ---------- Reduced motion ----------
 {
+  // The owner asked for motion even when the OS asks for less; calm mode is ?calm.
+  const rm = await newPage({ reducedMotion: 'reduce' });
+  await rm.goto(BASE + '?qa', { waitUntil: 'networkidle' });
+  check('OS reduced motion: floats still animate', (await rm.evaluate(() => getComputedStyle(document.querySelector('.float--1')).animationName)) !== 'none');
+  await rm.click('button[aria-label="Next flavour"]');
+  await rm.waitForTimeout(150);
+  check('OS reduced motion: swap still animates', (await state(rm)).scenes === 2);
+  await rm.close();
   const page = await newPage({ reducedMotion: 'reduce' });
-  await page.goto(BASE + '?qa', { waitUntil: 'networkidle' });
+  await page.goto(BASE + '?qa&calm', { waitUntil: 'networkidle' });
   await page.click('button[aria-label="Next flavour"]');
   await page.waitForTimeout(50);
   const s = await state(page);

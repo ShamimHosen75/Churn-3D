@@ -7,7 +7,7 @@ export function DragFollower() {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const fine = window.matchMedia('(pointer: fine)');
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const reduce = { get matches() { return document.documentElement.classList.contains('calm'); } };
     const el = ref.current!;
     let x = -200;
     let y = -200;

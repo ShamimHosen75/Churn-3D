@@ -1,8 +1,10 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from './scroll';
 
-const FULL = '(prefers-reduced-motion: no-preference)';
-const REDUCED = '(prefers-reduced-motion: reduce)';
+// Full motion unless calm mode (?calm) is on; see motion/scroll.ts.
+const calm = document.documentElement.classList.contains('calm');
+const FULL = calm ? 'not all' : 'all';
+const REDUCED = calm ? 'all' : 'not all';
 
 /**
  * Scroll choreography for everything below the hero fold, modelled on the reference recording:
